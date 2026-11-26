@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja da Turma</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+  <header>
+    <h1>Loja da Turma</h1>
+    <p>Programação WEB I — Atividade 02</p>
+  </header>
+
+  <div class="saudacao">
+    <p>Olá! Seja bem-vindo à nossa loja.</p>
+  </div>
+
+  <main>
+    <section>
+      <h2>Produtos</h2>
+
+      <ul class="vitrine">
+        <li>
+          <span>Caderno universitário</span>
+          <strong>R$ 24,90</strong>
+          <form action="/carrinho" method="POST">
+            <input type="hidden" name="id" value="1">
+            <button type="submit">Adicionar</button>
+          </form>
+        </li>
+
+        <li>
+          <span>Caneta azul</span>
+          <strong>R$ 2,50</strong>
+          <form action="/carrinho" method="POST">
+            <input type="hidden" name="id" value="2">
+            <button type="submit">Adicionar</button>
+          </form>
+        </li>
+
+        <li>
+          <span>Mochila</span>
+          <strong>R$ 149,00</strong>
+          <form action="/carrinho" method="POST">
+            <input type="hidden" name="id" value="3">
+            <button type="submit">Adicionar</button>
+          </form>
+        </li>
+
+        <li>
+          <span>Garrafa térmica</span>
+          <strong>R$ 59,90</strong>
+          <form action="/carrinho" method="POST">
+            <input type="hidden" name="id" value="4">
+            <button type="submit">Adicionar</button>
+          </form>
+        </li>
+
+        <li>
+          <span>Fone de ouvido</span>
+          <strong>R$ 89,00</strong>
+          <form action="/carrinho" method="POST">
+            <input type="hidden" name="id" value="5">
+            <button type="submit">Adicionar</button>
+          </form>
+        </li>
+      </ul>
+    </section>
+
+    <aside>
+      <h2>Carrinho</h2>
+      <p class="vazio">Seu carrinho está vazio.</p>
+
+      <h2>Finalizar pedido</h2>
+      <p>Adicione produtos para continuar.</p>
+      <button type="button" disabled>Fechar pedido</button>
+    </aside>
+  </main>
+
+</body>
+</html>

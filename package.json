@@ -1,0 +1,9 @@
+{
+  "name": "atividade02-loja",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Atividade 02 — o ponto de partida da Loja da Turma",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
